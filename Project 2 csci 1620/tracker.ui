@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>Tracker</class>
+  <widget class="QWidget" name="Tracker">
+    <property name="windowTitle">
+      <string>Calorie Tracker</string>
+    </property>
+    <layout class="QVBoxLayout" name="layoutMain">
+      <item>
+        <widget class="QLabel" name="dateLabel">
+          <property name="text">
+            <string>Meal date</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QDateEdit" name="date">
+          <property name="displayFormat">
+            <string>MMM d, yyyy</string>
+          </property>
+          <property name="calendarPopup">
+            <bool>true</bool>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="nameLabel">
+          <property name="text">
+            <string>Meal name</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLineEdit" name="name">
+          <property name="placeholderText">
+            <string>e.g. Chicken sandwich</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="calorieLabel">
+          <property name="text">
+            <string>Calories (kcal)</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLineEdit" name="calories">
+          <property name="placeholderText">
+            <string>e.g. 450</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QPushButton" name="addButton">
+          <property name="text">
+            <string>Add meal</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QLabel" name="listLabel">
+          <property name="text">
+            <string>Meals for the selected day</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QListWidget" name="meals" />
+      </item>
+      <item>
+        <widget class="QLabel" name="total">
+          <property name="text">
+            <string>Daily total: 0 kcal</string>
+          </property>
+        </widget>
+      </item>
+      <item>
+        <widget class="QPushButton" name="removeButton">
+          <property name="text">
+            <string>Remove selected meal</string>
+          </property>
+        </widget>
+      </item>
+    </layout>
+  </widget>
+</ui>

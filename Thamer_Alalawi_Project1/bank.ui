@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>491</width>
+    <height>424</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Bank Account Manager - Thamer Alalawi</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0" colspan="1">
+    <widget class="QLabel" name="name_label">
+     <property name="text">
+      <string>Account name</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="1" colspan="2">
+    <widget class="QLineEdit" name="name_input">
+   </widget>
+   </item>
+   <item row="1" column="0" colspan="1">
+    <widget class="QLabel" name="type_label">
+     <property name="text">
+      <string>Account type</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1" colspan="1">
+    <widget class="QComboBox" name="account_type">
+     <item>
+      <property name="text">
+       <string>Regular Account</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Saving Account</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item row="1" column="2" colspan="1">
+    <widget class="QPushButton" name="create_button">
+     <property name="text">
+      <string>Create Account</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="0" colspan="3">
+    <widget class="QLabel" name="list_label">
+     <property name="text">
+      <string>My accounts</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="0" colspan="3">
+    <widget class="QListWidget" name="account_list">
+   </widget>
+   </item>
+   <item row="4" column="0" colspan="3">
+    <widget class="QLabel" name="balance_label">
+     <property name="text">
+      <string>Balance: $0.00</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0" colspan="1">
+    <widget class="QLineEdit" name="amount_input">
+     <property name="placeholderText">
+      <string>Enter Amount</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1" colspan="1">
+    <widget class="QPushButton" name="deposit_button">
+     <property name="text">
+      <string>Deposit</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="2" colspan="1">
+    <widget class="QPushButton" name="withdraw_button">
+     <property name="text">
+      <string>Withdraw</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="0" colspan="3">
+    <widget class="QLabel" name="total_label">
+     <property name="text">
+      <string>Bank Total: $0.00</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>

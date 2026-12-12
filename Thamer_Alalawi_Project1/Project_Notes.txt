@@ -1,0 +1,11 @@
+Hello Professor.
+
+For my first project, I chose Lab 9, the Bank Account Manager.
+
+I improved Lab 9 by adding a GUI using PyQt6 and Qt Designer.
+
+Now users can create accounts, deposit money, and withdraw money using buttons.
+
+I also added a CSV file to save the accounts.
+
+Thamer Alalawi
